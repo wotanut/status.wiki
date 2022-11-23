@@ -6,7 +6,7 @@
 <br>
 
 <div align="center">
-    <h1>How does Sttus Checker work?</h1>
+    <h1>How does Status Checker work?</h1>
     <p>Status Checker splits everything into two, Discord bots and eveyrthing else, this is becuase thanks to Discord's API we can recieve bots going down instantly, for everything else (Minecraft servers, websites etc..) Every 5 minutes a requset is made to the url and if the HTTP response is not 200 then Status Checker sends the notification. Each bot or website is called an application or a service and each notification, rather obviously, is called a notification.</p>
 <div>
 
